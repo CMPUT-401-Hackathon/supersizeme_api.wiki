@@ -7,6 +7,10 @@
 * weight
 * activity level
 
+-/user/update
+* POST request to update personal information
+* username, new data
+
 - POST request for login
 * feeds in username
 * get back daily log (last 5 days), nutritional recommendations
