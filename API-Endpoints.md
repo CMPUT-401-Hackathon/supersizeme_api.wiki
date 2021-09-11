@@ -1,5 +1,5 @@
 # **/user**
-PUT request for new user
+POST request for new user
 * username
 * age
 * gender
@@ -8,8 +8,8 @@ PUT request for new user
 * activity level
 
 ## /user/{username}
-POST request to update personal information
-* username, new data
+PUT request to update personal information
+* gives new data that should be updated
 
 GET request for user's information
 * username
@@ -21,11 +21,8 @@ GET request for user's information
 * last 5 days of logs
 
 # **/nutrition**
-PUT request to add new food
-* item name, username, date
-
-DELETE request to remove a food eaten
-* item name, username, date
+GET request for group names
+* returns all of the different categories of foods
 
 ## /nutrition/{item_name}
 GET request for nutritional info
@@ -38,6 +35,15 @@ GET request for nutritional info for group of items
 # **/log**
 
 ## /log/{username}/{date}
+POST request to add new food
+* passes in item name, amount
+
+DELETE request to remove a food eaten
+* passes in item name
+
+PUT request to update a food that has been added
+* passes in item name, amount
+
 GET request for a day's nutrition
 * returns nutritional information for that day
 
